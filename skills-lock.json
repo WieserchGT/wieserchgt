@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "figma-icons-iconify": {
+      "commit": "ed9d026c7337aaa5744a8d932bb98005d8a14351",
+      "computedHash": "f54b6f462540b533749e7eb76e38b52d79e471c43639af37aab08e3a92ae6605",
+      "skillPath": "skills/figma-icons-iconify/SKILL.md",
+      "source": "douinc/agent-skills",
+      "sourceType": "github"
+    },
+    "figma-logos-svgl": {
+      "commit": "ed9d026c7337aaa5744a8d932bb98005d8a14351",
+      "computedHash": "99c62ddbd426bc837481c442bc9ca7c4aee58cb613cc3712d4fa7a0b740159cc",
+      "skillPath": "skills/figma-logos-svgl/SKILL.md",
+      "source": "douinc/agent-skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
